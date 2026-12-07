@@ -15,7 +15,6 @@
   </p>
 
   <p>
-    <a href="#why-font-wizard">Why Font Wizard?</a> &nbsp;·&nbsp;
     <a href="#install">Install</a> &nbsp;·&nbsp;
     <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
     <a href="#faq">FAQ</a> &nbsp;·&nbsp;
