@@ -2,17 +2,16 @@
 
   <img src="App/src/assets/font-wizard-icon.png" width="110" height="110" alt="Font Wizard icon" />
 
-  <h1>Font Wizard</h1>
 
-  <p><strong>Change the default Windows 10 &amp; 11 system font everywhere, as if Windows had an official setting for it.</strong></p>
+  <p><strong>Change the default Windows 11 &amp; 10 system font everywhere, as if Windows had an official setting for it.</strong></p>
   <br/>
 
   <p align="center">
     <a href="https://github.com/karnyadavdev/FontWizard/releases"><img src="https://shieldcn.dev/github/downloads/karnyadavdev/FontWizard.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=fab387" alt="Downloads" /></a>
     <a href="https://github.com/karnyadavdev/FontWizard/stargazers"><img src="https://shieldcn.dev/github/stars/karnyadavdev/FontWizard.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=f9e2af" alt="Stars" /></a>
     <a href="https://github.com/karnyadavdev/FontWizard/releases/latest"><img src="https://shieldcn.dev/github/release/karnyadavdev/FontWizard.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=cba6f7" alt="Release" /></a>
-    <a href="#install"><img src="https://shieldcn.dev/badge/Windows-10%20%C2%B7%2011-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=89b4fa" alt="Windows 10 and 11" /></a>
-    <a href="./LICENSE"><img src="https://shieldcn.dev/badge/License-MIT-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=a6e3a1" alt="MIT License" /></a>
+    <a href="#install"><img src="https://shieldcn.dev/badge/Windows-11%20%C2%B7%2010-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=89b4fa" alt="Windows 10 and 11" /></a>
+    
   </p>
 
   <p>
@@ -21,7 +20,6 @@
     <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
     <a href="#faq">FAQ</a> &nbsp;·&nbsp;
     <a href="#community-fonts">Community Fonts</a> &nbsp;·&nbsp;
-    <a href="#build-from-source">Build from Source</a>
   </p>
 
 </div>
