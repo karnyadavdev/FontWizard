@@ -44,7 +44,7 @@ Font Wizard replaces the actual default Windows fonts once. Every app and websit
 
 ## Install
 
-**Winget (recommended, skips Windows SmartScreen):**
+**Winget (recommended):**
 
 ```powershell
 winget install -e --id karnyadavdev.FontWizard
