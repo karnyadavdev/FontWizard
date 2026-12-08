@@ -87,6 +87,10 @@ winget install -e --id karnyadavdev.FontWizard
 
 ## FAQ
 
+**Q: Can I change only Segoe UI, only the monospace font, or mix different fonts?**
+
+A: Yes. You can change each font style separately. Click any style card in Font Wizard to swap just that one with a different `.ttf` file, or put the `.ttf` files you want (like default Segoe UI + JetBrains Mono, or vice versa) into one folder and load it with the **Local Fonts** button.
+
 **Q: Is this safe? Can it break Windows?**
 
 A: Yes, it's safe. Font Wizard checks your font files first, backs up your original Windows fonts before touching anything, and uses Windows' own restart replacement so locked files are swapped cleanly. Click **Restore Original Fonts** anytime to go back.
