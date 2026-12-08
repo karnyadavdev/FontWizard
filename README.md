@@ -18,7 +18,7 @@
     <a href="#install">Install</a> &nbsp;·&nbsp;
     <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
     <a href="#faq">FAQ</a> &nbsp;·&nbsp;
-    <a href="#community-fonts">Community Fonts</a> &nbsp;·&nbsp;
+    <a href="#community-fonts">Community Fonts</a> 
   </p>
 
 </div>
